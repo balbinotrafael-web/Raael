@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Fan Site - Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-contrast" onclick="toggleContrast()">Alto Contraste</button>
+        <button id="btn-text-plus" onclick="changeFontSize(1)">Aumentar Texto (+)</button>
+        <button id="btn-text-minus" onclick="changeFontSize(-1)">Diminuir Texto (-)</button>
+    </div>
+
+    <header>
+        <h1 class="logo-animation">FREE FIRE <span>FAN ZONE</span></h1>
+        <p>Escolha seu personagem e explore as habilidades!</p>
+    </header>
+
+    <main>
+        <section class="character-select">
+            
+            <div class="card" onclick="selectCharacter('Alok', 'Som de Elite: Cria uma aura que aumenta a velocidade e recupera vida.')">
+                <img src="assets/alok.png" alt="Personagem Alok do Free Fire">
+                <h3>Alok</h3>
+                <p class="source">Fonte: <a href="https://ff.garena.com/" target="_blank">Garena Free Fire Official</a></p>
+            </div>
+
+            <div class="card" onclick="selectCharacter('Kelly', 'Velocidade Extrema: Aumenta a velocidade de corrida.')">
+                <img src="assets/kelly.png" alt="Personagem Kelly do Free Fire">
+                <h3>Kelly</h3>
+                <p class="source">Fonte: <a href="https://ff.garena.com/" target="_blank">Garena Free Fire Official</a></p>
+            </div>
+
+            <div class="card" onclick="selectCharacter('Chrono', 'Escudo Tunado: Cria uma barreira que bloqueia danos.')">
+                <img src="assets/chrono.png" alt="Personagem Chrono do Free Fire">
+                <h3>Chrono</h3>
+                <p class="source">Fonte: <a href="https://ff.garena.com/" target="_blank">Garena Free Fire Official</a></p>
+            </div>
+
+        </section>
+
+        <section id="details-panel" class="hidden">
+            <h2 id="char-name">Nome do Personagem</h2>
+            <p id="char-skill">Habilidade do personagem aqui...</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>  body {
+    background-color: #121214;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Barra de Acessibilidade */
+.accessibility-bar {
+    background-color: #1a1a1e;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border-bottom: 2px solid #ffbc00;
+}
+
+.accessibility-bar button {
+    background: #ffbc00;
+    color: #000;
+    border: none;
+    padding: 8px 12px;
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-contrast" onclick="toggleContrast()">Alto Contraste</button>
+        <button id="btn-text-plus" onclick="changeFontSize(1)">Aumentar Texto (+)</button>
+        <button id="btn-text-minus" onclick="changeFontSize(-1)">Diminuir Texto (-)</button>
+    </div>
+
+    <header>
+        <h1 class="logo-animation">FREE FIRE <span>FAN ZONE</span></h1>
+        <p>Escolha seu personagem e explore as habilidades!</p>
+    </header>
+
+    <main>
+        <section class="character-select">
+            
+            <div class="card" onclick="selectCharacter('Alok', 'Som de Elite: Cria uma aura que 
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Animação do Título */
+.logo-animation {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #fff;
+    text-shadow: 0 0 10px #ffbc00;
+    animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
+}
+
+/* Grid de Personagens */
+.character-select {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+}
+
+/* Cards Animados (Efeito de Hover igual menu de jogo) */
+.card {
+    background: #1f1f23;
+    border: 2px solid #323238;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+    cursor: pointer;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #ffbc00;
+    box-shadow: 0 10px 20px rgba(255, 188, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.source {
+    font-size: 0.75rem;
+    color: #8d8d99;
+}
+
+.source a {
+    color: #ffbc00;
+    text-decoration: none;
+}
+
+/* Painel de Detalhes Interativo */
+#details-panel {
+    background: #1f1f23;
+    border: 2px solid #ffbc00;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Classe de Alto Contraste (Acessibilidade) */
+.high-contrast {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+.high-contrast .card {
+    background: #000 !important;
+    border: 3px solid #fff !important;
+}// Função para selecionar o personagem e exibir no painel (Interatividade)
+function selectCharacter(name, skill) {
+    const panel = document.getElementById('details-panel');
+    const charName = document.getElementById('char-name');
+    const charSkill = document.getElementById('char-skill');
+
+    charName.innerText = name;
+    charSkill.innerText = skill;
+    
+    // Remove a classe 'hidden' para mostrar o painel com efeito
+    panel.classList.remove('hidden');
+}
+
+// ACESSIBILIDADE: Alternar Alto Contraste
+function toggleContrast() {
+    document.body.classList.toggle('high-contrast');
+}
+
+// ACESSIBILIDADE: Mudar tamanho da fonte
+let currentFontSize = 16; 
+function changeFontSize(action) {
+    currentFontSize += action;
+    document.body.style.fontSize = currentFontSize + 'px';
+}
